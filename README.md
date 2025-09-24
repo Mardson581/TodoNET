@@ -13,9 +13,11 @@ A complete REST API for todo management built with ASP.NET Core, Entity Framewor
 
 ## 📚 API Endpoints
 
-GET	    /items	                Get all todo items
-GET	    /items/{id}	            Get item by ID
-POST	  /items	                Create new item
-PATCH	  /items/{id}/complete	  Mark as completed
-PATCH	  /items/{id}/uncomplete	Mark as uncompleted
-DELETE	/items/{id}	            Delete item
+| Method   | Endpoint       | Description                           |
+| :---------- | :--------- | :---------------------------------- |
+| `GET` | `/items` | Get all todo items |
+| `GET` | `/items/{id}` | Get item by ID |
+| `POST` | `/items` | Create new item |
+| `PATCH` | `/items/{id}/complete` | Mark as completed |
+| `PATCH` | `/items/{id}/uncomplete` | Mark as uncompleted |
+| `DELETE` | `/items/{id}` | Delete item |
